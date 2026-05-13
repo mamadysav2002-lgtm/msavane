@@ -1,0 +1,1143 @@
+body {
+    background-color: rgba(180, 226, 228, 0.47);
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid black;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url("image/fitness-gym-logo-with-strong-athlete-and-barbell-vector.webp");
+    background-size: 100px;
+    background-position: center;
+    padding: 15px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+}
+label{
+    color: black;
+}
+.menu {
+    width: 400px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+
+}
+
+.momo {
+    margin-right: 15px;
+    border-radius: 35px;
+    color: brown;
+    font-size: 20px;
+}
+
+.momo a {
+    text-decoration: none;
+    color: brown;
+
+}
+
+.rectangle {
+    height: 550px;
+    width: 90%;
+    border: 2px solid black;
+    margin: 50px auto;
+    background-image: url("image/gold-s-gym-nepal--8lajF7J8T0-unsplash\ \(1\).jpg");
+    justify-content: center;
+    align-items: center;
+    color: hwb(0 87% 9%);
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+}
+
+.image {
+    height: 60%;
+    overflow: hidden;
+    position: relative;
+    border-radius: 12px 12px 0 0;
+}
+
+img {
+    width: 90%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+.aa {
+    font-size: 3vw;
+    color: rgb(231, 222, 222);
+    text-align: center;
+    opacity: 100px;
+}
+
+.btn {
+    height: 40px;
+    width: 90px;
+    flex-direction: column;
+    display: flex;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    color: brown;
+    background-color: bisque;
+}
+
+.btn a {
+    text-decoration: none;
+
+}
+
+
+
+
+.rectanglee {
+    border: 1px solid black;
+    height: 350px;
+    width: 100%;
+    border-radius: 35px;
+
+
+}
+
+
+.gracias {
+    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+
+}
+
+img {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: flex-start;
+}
+
+p {
+    text-align: center;
+    font-size: 1.7vw;
+    color: cadetblue;
+    opacity: 80px;
+}
+
+.rects {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    opacity: 100px;
+    font-size: 40px;
+    margin: 20px;
+    color: brown;
+}
+
+
+
+table {
+    width: 50%;
+    text-align: center;
+    margin: 20px;
+}
+
+th {
+    border: 2px solid black;
+    background-color: rgb(78, 3, 45);
+    color: white;
+}
+
+td {
+    border: 2px solid rgba(181, 117, 117, 0.274);
+    padding: 15px;
+}
+
+.taf {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 30px;
+    opacity: 100px;
+}
+
+.containerr {
+    display: flex;
+    align-items: center;
+    font-size: 38px;
+    background-color: black;
+    gap: 10px;
+    justify-content: space-between;
+
+}
+
+.titre {
+    font-size: 35px;
+    padding: 4px;
+    margin: auto;
+    gap: 5px;
+    text-align: center;
+}
+
+.momo input {
+    width: 90%;
+    height: 30px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color:  rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);
+}
+
+.mimi input {
+    width: 90%;
+    height: 30px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color:  rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);
+}
+
+.mdp {
+    text-align: end;
+    color: brown;
+}
+
+.sc a {
+    width: 70%;
+    height: 50px;
+    margin: auto;
+    text-align: center;
+    border: 2px solid brown;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    display: flex;
+    background-color: brown;
+    color: white;
+    text-decoration: none;
+}
+
+.mdp a {
+    text-decoration: none;
+    color: brown;
+
+}
+.regle{
+    display: flex;
+    justify-content: space-around;
+}
+
+.op select {
+    width: 95%;
+    height: 60px;
+    border-radius: 20px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);
+}
+.sale input {
+    width: 90%;
+    height: 100px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);
+
+}
+
+.enfin {
+    width: 90%;
+    height: 230px;
+    background-color: rgb(93, 99, 93);
+    border: 1px solid  rgb(144, 220, 144);;
+    
+    border-radius: 20px;
+    padding: 15px;
+    
+    
+}
+
+.zzz {
+    text-align: center;
+
+}
+
+.zza {
+    text-align: center;
+    font-size: 20px;
+    align-items: center;
+}
+
+.zza a {
+    text-decoration: none;
+}
+
+.liens {
+    text-align: center;
+    margin-right: 30px;
+    align-items: center;
+    margin: auto;
+
+}
+
+.liens a {
+    text-decoration: none;
+}
+
+.der {
+    opacity: 80px;
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+    color: brown;
+}
+.content{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin: 20px auto;
+    
+}
+.block{
+    height: 450px;
+    border: 2px solid black;
+    border-radius:0 0 20px 20px;
+}
+@media(max-width:820px){
+  .content{ grid-template-columns: repeat(2,1fr);
+
+   }
+    .bt8{
+    font-size: 25px;
+   }
+    .block{font-size: 25px;
+
+    }
+    
+
+}
+@media(max-width:450px){
+   }
+   .bt8{
+    font-size: 25px;
+   }
+   
+    .footer {font-size: 25px ;
+
+    }
+    .p{
+        font-size: 20px ;
+    }
+    img{
+        height: 40%;
+        
+    }
+    .btn8{
+        height: 90px;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+    }
+
+
+.prog{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    font-size: 20px;
+    color: brown;
+}
+.descrip{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 25px;
+    font-size: 35px;
+    color: brown;
+}
+.zert{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    border-radius: 25px;
+    color: white;
+    background-color:beige;
+}
+.zert a{
+    text-decoration: none;
+    color: brown;
+}
+@media(max-width:390px){
+    .container{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+img{
+    display: grid;
+grid-template-columns: repeat(4,1fr);
+gap: 20px;
+width: 100%;
+height: 60%;
+}
+
+@media(max-width:820px) {
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rectanglee {
+        background-color: white;
+    }
+}
+
+@media(max-width:450px) {
+    .content {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .rectanglee {
+        background-color: white;
+    }
+}
+
+
+@media(max-width:820px) {
+
+
+    .taf {
+        background-color: white;
+    }
+}
+
+@media(max-width:450px) {
+
+
+
+    .taf {
+        background-color: white;
+    }
+}
+.user{
+    display: flex;
+    gap:15px ;
+    justify-content: center;
+    width: 90%;
+    margin: auto;
+    
+}
+@media(max-width:820px) {
+    .user {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .user {
+        
+    }
+}
+
+@media(max-width:450px) {
+    .user {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .user {
+        
+    }
+}
+
+
+
+
+.rectangleee {
+    border: 1px solid black;
+    height: auto;
+    border-radius: 25px;
+    width: 280px;
+}
+.contente1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 85%;
+    margin: auto;
+    justify-content: center;
+}
+
+@media(max-width:820px) {
+    .contente1 {
+        grid-template-columns: repeat(2, 1fr);
+     
+    }
+
+    .rectangleee {
+        background-color: cadetblue;
+         width: 90%;
+    }
+    .footer{
+          font-size: 20px;
+    }
+    img{
+        height: 50%;
+    }
+}
+
+@media(max-width:450px) {
+    .contente1{
+        grid-template-columns: repeat(1, 1fr);
+        width: 90%;
+    }
+
+    .rectangleee {
+        background-color: blueviolet;
+        
+    }
+    .footer{
+        font-size: 20px;
+
+    }
+     img{
+        height: 50%;
+    }
+}
+
+@media(max-width:820px) {
+    .rectangle {
+       
+    }
+    .titreee{
+        font-size:65px
+    }
+
+}
+
+@media(max-width:450px) {
+    .rectangle {
+        
+    }
+
+    .titreee{
+        font-size: 65px;
+    }
+}
+
+.ali {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+
+.menu {
+    width: 400px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+
+}
+
+.momo {
+    margin-right: 15px;
+    border-radius: 35px;
+    color: brown;
+    font-size: 20px;
+}
+
+.momo a {
+    text-decoration: none;
+    color: brown;
+
+}
+
+.rectangle{
+    height: 550px;
+    width: 90%;
+    border: 2px solid black;
+    margin: 50px auto;
+    background-image: url("image/gold-s-gym-nepal--8lajF7J8T0-unsplash\ \(1\).jpg");
+    justify-content: center;
+    align-items: center;
+    color: hwb(0 87% 9%);
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+}
+
+.hero {
+    border: 1px solid black;
+    border-radius: 12px;
+    height: 450px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+.description {
+    height: 40%;
+    margin: 20px 0;
+}
+.descripe{
+    font-size: 40px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 20px;
+    color: brown;
+}
+
+.titreee {
+    font-size: 5vw;
+    color: brown;
+    text-align: center;
+    opacity: 100px;
+ 
+}
+
+.aa {
+    font-size: 3vw;
+    color: rgb(231, 222, 222);
+    text-align: center;
+    opacity: 1;
+}
+
+.btn {
+    height: 40px;
+    width: 90px;
+    flex-direction: column;
+    display: flex;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    color: brown;
+    background-color: bisque;
+}
+
+.btn a {
+    text-decoration: none;
+
+}
+
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+
+.footer{
+    color:black ;
+}
+
+.gracias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.parent {
+    border-bottom: auto;
+    gap: 20px;
+}
+
+.splende {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    opacity: 1;
+    font-size: 22px;
+    color: brown;
+}
+
+p {
+    text-align: center;
+    font-size: 1.7vw;
+    color: black;
+    opacity: 8px;
+}
+
+.rects {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    opacity: 1;
+    font-size: 40px;
+    margin: 20px;
+}
+
+table {
+    width: 50%;
+    text-align: center;
+    margin: auto;
+}
+
+th {
+    border: 2px solid black;
+    background-color: rgb(78, 3, 45);
+    color: white;
+}
+
+td {
+    border: 2px solid rgba(181, 117, 117, 0.274);
+    padding: 15px;
+}
+
+.taf {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 25px;
+    opacity: 100px;
+    margin: 25px;
+    color: brown;
+}
+
+.logoo {
+    width: 10%;
+    height: 40px;
+    border-radius: 35%;
+    border: 2px solid black;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    background-image: url("image/valkovav-sports-1962574.jpg");
+    background-size: 100px;
+    padding: 15px;
+}
+
+.containerr {
+    display: flex;
+    align-items: center;
+    font-size: 38px;
+    background-color: black;
+
+}
+
+.titre {
+    font-size: 35px;
+    padding: 4px;
+    margin: auto;
+    gap: 5px;
+    text-align: center;
+    color: brown;
+}
+
+.momo input {
+    width: 90%;
+    height: 30px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);;
+}
+
+.mimi input {
+    width: 90%;
+    height: 30px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid  rgb(144, 220, 144);;
+}
+
+.mdp {
+    text-align: end;
+    color: brown;
+}
+
+.sc a {
+    width: 70%;
+    height: 50px;
+    margin: auto;
+    text-align: center;
+    border: 2px solid brown;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    display: flex;
+    background-color: brown;
+    color: white;
+    text-decoration: none;
+}
+
+.mdp a {
+    text-decoration: none;
+    color: brown;
+}
+
+.splendeur {
+    border: 2px solid #fff;
+    width: 50%;
+
+    margin: auto;
+    border-radius: 35px;
+    padding: 15px;
+    background-color: rgb(244, 235, 235);
+    color: green;
+
+}
+
+.op select {
+    width: 95%;
+    height: 60px;
+    border-radius: 20px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid white;
+}
+
+.sale input {
+    width: 90%;
+    height: 100px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(144, 220, 144);
+    border: 2px solid white;
+
+}
+
+.enfin {
+    width: 90%;
+    height: 200px;
+    background-color: rgb(144, 220, 144);
+    border: 1px solid  rgb(144, 220, 144);
+    margin: 25px auto;
+
+}
+
+.zzz {
+    text-align: center;
+
+}
+
+.zza {
+    text-align: center;
+    font-size: 20px;
+    align-items: center;
+}
+
+.zza a {
+    text-decoration: none;
+}
+
+.liens {
+    text-align: center;
+    margin-right: 30px;
+    align-items: center;
+    margin: auto;
+
+}
+
+.liens a {
+    text-decoration: none;
+}
+
+
+
+
+@media(max-width:820px) {
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        background-color: white;
+    }
+}
+
+@media(max-width:450px) {
+    .content {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .hero {
+        background-color: white;
+    }
+}
+
+@media(max-width:820px) {
+    .splendeur {
+        width: 100%;
+    }
+
+}
+
+@media(max-width:450px) {
+    .splendeur {
+       width: 100%;
+    }
+    .menu{
+        font-size: auto;
+    }
+}
+
+
+
+@media(max-width:820px) {
+
+
+    .taf {
+        background-color: white;
+    }
+}
+
+@media(max-width:390px) {
+
+
+
+    .taf {
+        background-color: white;
+    }
+}
+@media(max-width:820px) {
+
+
+    .enfin {
+        background-color: white;
+        margin: 10px auto;
+        width: 50%;
+    
+    }
+    .zza a{
+         font-size: 10px;
+    }
+    .aym{
+        font-size: 10px;
+    }
+}
+
+@media(max-width:390px) {
+
+
+
+    .enfin {
+        background-color: white;
+        margin: 10px auto;
+         width: 50%;
+    }
+    .zza a{
+         font-size: 10px;
+         text-align: center;
+    }
+    .aym{
+        font-size: 10px;
+    }
+}
+
+
+.hero {
+    border: 1px solid black;
+    height: 830px;
+    border-radius: 25px;
+
+}
+
+.fanta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+@media(max-width:820px) {
+    .fanta {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        background-color: cadetblue;
+    }
+}
+
+@media(max-width:450px) {
+    .fanta {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .hero {
+        background-color: blueviolet;
+    }
+}
+
+@media(max-width:820px) {
+    .rectangle {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rectangle {
+        background-color: white;
+    }
+}
+
+@media(max-width:450px) {
+    .rectangle {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .rectangle {
+        background-color: white;
+    }
+}
+
+.ali {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+
+
+}
+
+.img {
+    display: flex;
+    gap: 10px;
+    
+}
+.holt{
+    display: flex;
+    gap: 15px;
+}
+
+@media(max-width:820px){
+    .holt {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .block {
+        background-color: white;
+    }
+}
+
+@media(max-width:450px){
+    .holt {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .block {
+        background-color: white;
+    }
+}
+.rectangle8{
+    border: 2px solid black;
+    width:90% ;
+    height: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    background-image:url(image/WhatsApp\ Image\ 2026-05-12\ at\ 00.29.24.jpeg) ;
+}
+
+
+.menus{
+display: flex;
+margin: 20px;
+}
+
+@media(max-width:820px) {
+
+
+    .taf {
+        background-color: white;
+    }
+}
+
+@media(max-width:390px) {
+
+
+
+    .taf {
+        background-color: white;
+    }
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+}
+.footer-box h2{
+    margin-bottom: 20px;
+    font-size: 25px;
+    
+}
+.footer-box  a{
+    text-decoration: none;
+}
+.footer-box p{
+    line-height: 28px;
+    color: #cfcfcf;
+}
+.footer-box a:hover{
+    color: #ffffff;
+    padding-left: 5px;
+}
+.social-icons{
+    margin-top: 20px;
+}
+.social-icons i{
+    font-size: 22px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.footer-bottom{
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    text-align: center;
+    color: #b5b5b5;
+}
+.albi{
+    background-color: #0d0d0d;
+    color: white;
+    padding: 50px 10%;
+    border: 2px solid black;
+    width: 60% ;
+    height: 100px auto;
+    margin: 25px auto;
+    gap: 15px ;
+    text-align: center;
+    border-radius: 25px;
+    
+    
+}
+.aligne{
+    text-align: center;
+}
+@media(max-width:890px){
+    .footer-container{
+        grid-template-columns: 1fr;
+    }
+    footer{text-align: center;}
+}
